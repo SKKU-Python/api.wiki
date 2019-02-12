@@ -2,7 +2,7 @@
 
 * [뉴스 API](https://developers.naver.com/docs/search/news/)
 
-* [지도 API](https://developers.naver.com/docs/map/overview/
+* [지도 API](https://developers.naver.com/docs/map/overview/)
 
 * 이원하 블로그 참고자료
 
